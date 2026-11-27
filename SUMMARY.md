@@ -1,7 +1,12 @@
 # Table of contents
 
+## Prise en main
+
 * [Lancement de l'application](README.md)
   * [Connexion](lancement-de-lapplication/connexion.md)
+
+## Guide des opérations
+
 * [Actions principales](actions-principales/README.md)
   * [Activités](actions-principales/activites/README.md)
     * [Tableau de bord](actions-principales/activites/tableau-de-bord.md)
@@ -32,7 +37,15 @@
     * [Se déconnecter](actions-principales/compte/se-deconnecter.md)
 * [Créer une mission](creer-une-mission.md)
 * [Exécution - Mon itinéraire](execution-mon-itineraire.md)
+
+## Scénarios
+
 * [Mode sans itinéraire](mode-sans-itineraire/README.md)
   * [Attribuer le dépôt / bâtiment](mode-sans-itineraire/attribuer-le-depot-batiment.md)
   * [Changement de statut](mode-sans-itineraire/changement-de-statut.md)
   * [Gestion des navettes - scénario négatif](mode-sans-itineraire/gestion-des-navettes-scenario-negatif.md)
+
+## Référence
+
+* [Trouver une rubrique (A–Z)](reference/find-a-topic.md)
+* [Glossaire](reference/glossary.md)
