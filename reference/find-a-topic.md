@@ -6,7 +6,7 @@ description: "Trouvez toutes les rubriques du guide de l’application mobile No
 
 ## Présentation
 
-Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la section à laquelle elles appartiennent et ce qu’elles vous permettent de faire. Pour parcourir le guide par thème, consultez [Lancement de l'application](../README.md).
+Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la section à laquelle elles appartiennent et ce qu’elles vous permettent de faire. Pour parcourir le guide par thème, consultez l’[Introduction](../README.md).
 
 ## A
 
@@ -57,7 +57,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
-| [Lancement de l'application](../README.md) | Lancement de l'application | Démarrez l’application et accédez au menu principal, avec les fonctionnalités de votre rôle. |
+| [Lancement de l'application](../lancement-de-lapplication/README.md) | Lancement de l'application | Démarrez l’application et accédez au menu principal, avec les fonctionnalités de votre rôle. |
 | [Livraisons non planifiées](../actions-principales/missions/livraisons-non-planifiees.md) | Actions principales | Gérez les colis qui ne sont pas encore attribués à une tournée de livraison. |
 
 ## M
@@ -106,5 +106,5 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 ## Rubriques connexes
 
-* [Lancement de l'application](../README.md)
+* [Introduction](../README.md)
 * [Glossaire](glossary.md)

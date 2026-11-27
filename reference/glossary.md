@@ -37,5 +37,5 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 
 ## Rubriques connexes
 
-* [Lancement de l'application](../README.md)
+* [Introduction](../README.md)
 * [Trouver une rubrique (A–Z)](find-a-topic.md)

@@ -1,8 +1,10 @@
 # Table of contents
 
+* [Introduction](README.md)
+
 ## Prise en main
 
-* [Lancement de l'application](README.md)
+* [Lancement de l'application](lancement-de-lapplication/README.md)
   * [Connexion](lancement-de-lapplication/connexion.md)
 
 ## Guide des opérations

@@ -1,7 +1,33 @@
-# Lancement de l'application
+# Introduction
 
-Le **Lancement de l'application** l'écran est le point de départ de l'application. Après s'être connectés avec succès, les utilisateurs sont dirigés vers l'interface principale, où ils peuvent accéder à toutes les fonctionnalités disponibles en fonction du rôle et des autorisations qui leur sont attribués. Le menu principal offre une navigation rapide vers les tâches opérationnelles, la gestion des missions, les fonctions de dépôt, les paramètres du compte et d'autres fonctionnalités de l'application, permettant aux utilisateurs de commencer efficacement leurs activités quotidiennes.
+L’application mobile **Nomadia Delivery** est le compagnon de terrain du back-office Nomadia Delivery. Les livreurs l’utilisent pour effectuer leurs tournées, mettre à jour le statut de chaque mission, créer des missions sur place et gérer les opérations de dépôt, comme la réception, la mise à quai, le chargement et le déchargement des colis. Chaque action est synchronisée en temps réel avec le back-office : les planificateurs voient toujours l’avancement réel des livraisons.
 
+L’application s’adapte au rôle et aux droits de chaque utilisateur : le menu principal n’affiche que les fonctionnalités qu’il peut utiliser.
+
+## Avant de commencer
+
+* Disposez d’un compte actif sur l’application mobile **Nomadia Delivery**, avec l’accès mobile activé dans le back-office.
+* Installez l’application sur votre appareil mobile et autorisez l’accès à l’appareil photo pour scanner les codes-barres et prendre des photos.
+* Connaissez votre agence et, si vous travaillez avec des tournées planifiées, les tournées qui vous sont attribuées.
+
+## Présentation de la fonctionnalité
+
+* **Lancement et connexion** : le point de départ de l’application, où vous vous connectez et accédez au menu principal.
+* **Actions principales** : le menu principal, avec les sections **Activités**, **Missions**, **Dépôt** et **Compte**.
+* **Missions et tournées** : effectuez vos tournées, livrez ou collectez les colis, et mettez à jour les missions en scannant.
+* **Opérations de dépôt** : réceptionnez, regroupez, mettez à quai, stockez, préparez, chargez, déchargez et transférez les colis.
+* **Mode sans itinéraire** : suivez les colis et changez leur statut sans tournées planifiées.
+
+## Dans l’application mobile
+
+* Les livreurs se connectent, ouvrent leurs tournées et effectuent les missions dans l’ordre.
+* Chaque mission passe par ses statuts, comme Chargée ou Livrée, au fur et à mesure que le livreur la scanne et la met à jour.
+* Le personnel de dépôt réceptionne, prépare et charge les colis avant le départ des tournées, et décharge les colis non livrés en fin de journée.
+
+## Dans le back-office
+
+* Les planificateurs créent les missions et les tournées, et les attribuent aux livreurs.
+* Ils suivent l’avancement de chaque tournée en temps réel, avec les statuts, les photos et les réponses aux questionnaires envoyés depuis l’application.
 ## À qui s’adresse ce guide
 
 | Lecteur | Ce que vous trouverez | Commencez ici |
@@ -16,7 +42,7 @@ Le **Lancement de l'application** l'écran est le point de départ de l'applicat
 
 | Section | Ce que vous trouverez |
 | ------- | --------------------- |
-| [Lancement de l'application](README.md) | Le point de départ de l’application et son menu principal. |
+| [Lancement de l'application](lancement-de-lapplication/README.md) | Le point de départ de l’application et son menu principal. |
 | [Connexion](lancement-de-lapplication/connexion.md) | Comment se connecter à l’application. |
 
 ### Guide des opérations
@@ -58,9 +84,17 @@ Le **Lancement de l'application** l'écran est le point de départ de l'applicat
 | Trouver une rubrique par son nom | [Trouver une rubrique (A–Z)](reference/find-a-topic.md) |
 | Comprendre un terme | [Glossaire](reference/glossary.md) |
 
+## Conseils
+
+{% hint style="info" %}
+**Synchronisation en temps réel** : à chaque mise à jour du statut d’une mission dans l’application, la modification est immédiatement synchronisée avec le back-office, pour que chacun travaille avec des informations à jour.
+{% endhint %}
+
 ## Rubriques connexes
 
+* [Lancement de l'application](lancement-de-lapplication/README.md)
 * [Connexion](lancement-de-lapplication/connexion.md)
 * [Actions principales](actions-principales/README.md)
 * [Trouver une rubrique (A–Z)](reference/find-a-topic.md)
 * [Glossaire](reference/glossary.md)
+* [Guide du back-office Nomadia Delivery](https://nomadia-docs.gitbook.io/delivery/home/fr)
