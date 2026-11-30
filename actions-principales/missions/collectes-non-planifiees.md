@@ -2,7 +2,7 @@
 
 Gérez les colis qui n'ont pas encore été attribués à une tournée de collecte à l'aide de la fonctionnalité des collectes non planifiées. Cet outil vous permet d'identifier, de charger et de planifier les colis non attribués dans votre plan de collecte quotidien. En suivant ces étapes, vous vous assurerez que chaque colis est pris en compte et prêt pour la collecte.
 
-#### Prise en main
+## Avant de commencer
 
 Pour gérer les livraisons non planifiées, assurez-vous d'avoir un compte de répartiteur actif et que la caméra de votre appareil mobile fonctionne pour le scan.
 
@@ -14,13 +14,13 @@ Pour gérer les livraisons non planifiées, assurez-vous d'avoir un compte de r�
 
 <figure><img src="../../.gitbook/assets/image (40).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Espace des collectes non planifiées**: Affiche tous les colis actuellement en attente d'une attribution de tournée dans une liste centrale unique.
 * **Icône de scan**: Active la caméra pour identifier rapidement un colis en scannant son code-barres.
 * **Planifier**: Ouvre le menu de sélection de la date et de la tournée pour attribuer les colis sélectionnés au plan de livraison.
 
-#### Mode d'emploi : charger et attribuer les collectes non planifiées
+## Charger et attribuer les collectes non planifiées
 
 **Identification et chargement des colis**
 
@@ -67,13 +67,26 @@ Prenez en charge une mission pour vous l'attribuer et commencer le processus de 
 
 <figure><img src="../../.gitbook/assets/image (48).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Traitement par lot**: Sélectionnez plusieurs colis à la fois pour attribuer plusieurs livraisons à une tournée en une seule action.&#x20;
-* 💡 **Vérification visuelle**: Vérifiez la présence du petit cercle vert à côté d'un colis pour confirmer qu'il a été chargé avec succès.&#x20;
+La collecte vous est attribuée et est chargée sur votre tournée.
+
+## Conseils
+
+{% hint style="info" %}
+**Traitement par lot**: Sélectionnez plusieurs colis à la fois pour attribuer plusieurs livraisons à une tournée en une seule action.&#x20;
+{% endhint %}
+
+{% hint style="info" %}
+**Vérification visuelle**: Vérifiez la présence du petit cercle vert à côté d'un colis pour confirmer qu'il a été chargé avec succès.&#x20;
+{% endhint %}
 
 <br>
 
-
-
 <br>
+
+## Rubriques connexes
+
+* [Missions](README.md)
+* [Livraisons non planifiées](livraisons-non-planifiees.md)
+* [Créer ma tournée](creer-ma-tournee.md)

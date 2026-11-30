@@ -2,7 +2,7 @@
 
 La fonctionnalité de chargement mobile de Nomadia Delivery permet aux utilisateurs de livraison de gérer les statuts des colis et de suivre les activités de chargement. Les utilisateurs peuvent vérifier les colis et les missions avant de commencer leurs tournées afin d’assurer une préparation efficace. Ce flux de travail simplifie la transition entre l’entrepôt et le véhicule.
 
-#### Prise en main
+## Avant de commencer
 
 * Application mobile ND installée sur l’appareil.
 * Un itinéraire attribué disponible dans l’application.
@@ -14,7 +14,7 @@ La fonctionnalité de chargement mobile de Nomadia Delivery permet aux utilisate
 
 <figure><img src="../../.gitbook/assets/image (106).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### **Aperçu de la fonctionnalité**
+## Présentation de la fonctionnalité
 
 * **À charger**: Affiche tous les colis et les missions en attente de chargement.
 * **Non chargé**: Liste les colis qui ne sont pas encore dans le véhicule.
@@ -45,7 +45,7 @@ La fonctionnalité de chargement mobile de Nomadia Delivery permet aux utilisate
 
 <figure><img src="../../.gitbook/assets/image (108).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### **Procédure : charger les colis par scan**
+## Charger les colis par scan
 
 1. Accédez à la fonctionnalité de scan pour charger rapidement les colis.
 
@@ -55,7 +55,11 @@ La fonctionnalité de chargement mobile de Nomadia Delivery permet aux utilisate
 
 <figure><img src="../../.gitbook/assets/image (110).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Procédure : charger les colis manuellement - si le code-barres physique est illisible ou endommagé
+### Résultat
+
+Les colis scannés sont marqués comme chargés.
+
+## Charger les colis manuellement si le code-barres physique est illisible ou endommagé
 
 1. Appuyez longuement sur l’entrée du colis pour mettre à jour le statut manuellement.
 2. Repérez l’entrée du colis dans la liste si aucun scan physique n’est possible.
@@ -70,7 +74,11 @@ La fonctionnalité de chargement mobile de Nomadia Delivery permet aux utilisate
 
 <figure><img src="../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
 
-#### Procédure : terminer le flux de chargement
+### Résultat
+
+Le statut du colis passe à **Chargé** dans le back-office.
+
+## Terminer le flux de chargement
 
 1. Vérifiez tous les colis et machines chargés dans la liste.
 2. Sélectionnez **Valider** pour confirmer la fin du chargement.
@@ -87,16 +95,32 @@ Si un colis ou une mission inattendu(e) est scanné(e), l’application l’iden
 
 <figure><img src="../../.gitbook/assets/image (124).png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Réinitialiser la progression**: Utilisez **Réinitialiser tous les colis** dans le menu à ellipses pour effacer tous les statuts et recommencer.
-* 💡 **Vue plus épurée**: Utilisez le **Configuration** pour réduire les panneaux d’opérations et obtenir une interface plus épurée.
-* ⚠️ **Problèmes de scan**: Effectuez un scan manuel par appui long si le lecteur de code-barres physique tombe en panne.
+Le chargement est terminé, et vous pouvez démarrer votre tournée.
 
-#### <br>
+## Conseils
+
+{% hint style="info" %}
+**Réinitialiser la progression**: Utilisez **Réinitialiser tous les colis** dans le menu à ellipses pour effacer tous les statuts et recommencer.
+{% endhint %}
+
+{% hint style="info" %}
+**Vue plus épurée**: Utilisez le **Configuration** pour réduire les panneaux d’opérations et obtenir une interface plus épurée.
+{% endhint %}
+
+{% hint style="warning" %}
+**Problèmes de scan**: Effectuez un scan manuel par appui long si le lecteur de code-barres physique tombe en panne.
+{% endhint %}
 
 <br>
 
 \
 \
 <br>
+
+## Rubriques connexes
+
+* [Dépôt](README.md)
+* [Déchargement](dechargement.md)
+* [Missions de transfert](missions-de-transfert.md)

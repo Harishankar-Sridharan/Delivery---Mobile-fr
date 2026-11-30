@@ -2,7 +2,7 @@
 
 Mettez à jour le statut des colis et des machines afin de maintenir un suivi en temps réel pour le back-office. Cette fonctionnalité vous permet de faire progresser efficacement les éléments dans les flux de collecte et de livraison. Vous obtiendrez une visibilité complète et une continuité du processus en enregistrant avec précision chaque étape du cycle logistique.&#x20;
 
-#### Prise en main
+## Avant de commencer
 
 Prérequis :
 
@@ -11,14 +11,14 @@ Prérequis :
 
 <figure><img src="../.gitbook/assets/image (175).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu des fonctionnalités
+## Présentation de la fonctionnalité
 
 * **Livré**: Activez ce commutateur pour marquer un article comme livré avec succès.
 * **Nom de réservation**: Saisissez le nom du destinataire ou de la personne qui prend en charge l'article.
 * **Navette :** Sélectionnez la navette spécifique ou l'horaire pour la réservation de livraison.
 * **Modèle :** Un regroupement ou une catégorie prédéfinis appliqués lors de l'étape de collecte.
 
-#### Mode d'emploi : mettre à jour le statut sur Collecté
+## Mettre à jour le statut sur Collecté
 
 1. Activez le **DA est collecté** option.
 
@@ -50,7 +50,11 @@ Prérequis :
 
 <figure><img src="../.gitbook/assets/image (182).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Mode d'emploi : mettre à jour le statut sur Livré
+### Résultat
+
+Le statut du colis passe à **Collecté**, et l’étape suivante du flux de livraison est déclenchée.
+
+## Mettre à jour le statut sur Livré
 
 1. Scannez la même machine et appuyez sur le **coche.**&#x20;
 2. Activez le **Livré** statut.
@@ -73,10 +77,28 @@ Prérequis :
 
 <figure><img src="../.gitbook/assets/image (185).png" alt=""><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Privilèges du dispatcher**: La connexion en tant que dispatcher vous permet de modifier plusieurs statuts, comme collecté et livré.
-* 💡 **Automatisation du flux de travail**: La finalisation d’un changement de statut déclenche automatiquement l’étape suivante du flux de livraison.
-* ⚠️ **Connexion requise**: Vous devez être connecté en tant qu'utilisateur de dispatch pour garantir que les changements de statut se synchronisent avec le back-office.
+Le statut du colis passe à **Livré** et est synchronisé avec le back-office.
+
+## Conseils
+
+{% hint style="info" %}
+**Privilèges du dispatcher**: La connexion en tant que dispatcher vous permet de modifier plusieurs statuts, comme collecté et livré.
+{% endhint %}
+
+{% hint style="info" %}
+**Automatisation du flux de travail**: La finalisation d’un changement de statut déclenche automatiquement l’étape suivante du flux de livraison.
+{% endhint %}
+
+{% hint style="warning" %}
+**Connexion requise**: Vous devez être connecté en tant qu'utilisateur de dispatch pour garantir que les changements de statut se synchronisent avec le back-office.
+{% endhint %}
 
 <br>
+
+## Rubriques connexes
+
+* [Mode sans itinéraire](README.md)
+* [Attribuer le dépôt / bâtiment](attribuer-le-depot-batiment.md)
+* [Gestion des navettes - scénario négatif](gestion-des-navettes-scenario-negatif.md)

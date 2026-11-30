@@ -4,7 +4,7 @@ Préparer les colis permet d’organiser et de préparer les colis avant leur ch
 
 Contrairement à la Zone de quai, Préparer les colis peut être effectué qu’une tournée ait été créée ou non. Cela offre une plus grande flexibilité pour préparer les colis à l’avance et rationaliser les opérations d’entrepôt.
 
-#### Prise en main
+## Avant de commencer
 
 * Appareil mobile avec l’application Nomadia Delivery installée.
 * Accès au menu Actions principales.
@@ -13,7 +13,7 @@ Contrairement à la Zone de quai, Préparer les colis peut être effectué qu’
 * Accédez à la **Actions principales** écran.
 * Appuyez sur **Préparer les colis**.
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 **Scanner de code-barres**: Utilisez le scanner de codes-barres pour scanner les identifiants des colis et les ajouter au processus de préparation.
 
@@ -23,7 +23,7 @@ Contrairement à la Zone de quai, Préparer les colis peut être effectué qu’
 
 **Suivi par le Back Office**: Les colis préparés peuvent être suivis depuis le Back Office pour assurer la visibilité opérationnelle et le suivi.
 
-#### Mode d’emploi : Préparer les colis
+## Préparer les colis
 
 1. Appuyez sur **Préparer les colis** depuis le menu Actions principales.
 
@@ -44,17 +44,31 @@ Contrairement à la Zone de quai, Préparer les colis peut être effectué qu’
 
 <figure><img src="../../.gitbook/assets/image (96).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-#### 💡 Préparer les colis vs. Zone de quai
+Les colis sont préparés, et leur statut est visible dans le back-office.
+
+## Conseils
+
+{% hint style="info" %}
+**Préparer les colis vs. Zone de quai**
 
 Comprendre la différence entre ces deux fonctionnalités vous aide à choisir le bon flux de travail :
 
 * **Zone de quai** ne peut être utilisé que lorsqu’une tournée est disponible et que les colis doivent être attribués à une tournée spécifique pour un jour donné.
 * **Préparer les colis** peut être utilisé qu’une tournée existe ou non, ce qui permet de préparer les colis à l’avance avant la fin de la planification de la tournée.
+{% endhint %}
 
-#### 💡 Vérification dans le Back Office
+{% hint style="info" %}
+**Vérification dans le Back Office**
 
 Vérifiez le statut du colis préparé dans le Back Office afin de vous assurer que tous les colis ont été traités avec succès et qu’ils sont prêts pour l’étape suivante du flux de livraison.
+{% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (99).png" alt=""><figcaption></figcaption></figure>
+
+## Rubriques connexes
+
+* [Dépôt](README.md)
+* [Stocker](stocker.md)
+* [Déchargement](dechargement.md)

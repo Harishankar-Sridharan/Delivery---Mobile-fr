@@ -2,20 +2,20 @@
 
 La fonction de gestion des contacts vous permet d’accéder à votre liste de numéros de téléphone essentiels et de la mettre à jour. Elle garantit un accès rapide aux contacts clés lorsque vous êtes sur le terrain.
 
-#### Prise en main
+## Avant de commencer
 
 * Appareil mobile avec **Nomadia Delivery** l'application installée.
 * Compte utilisateur actif.
 * Ouvrez l’application sur l’ **Écran d’action principal**.
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Icône d’appel**: Ouvre la liste de contacts pour une communication rapide.
 * **Page des contacts**: Affiche tous les numéros de téléphone configurés précédemment.
 
 <figure><img src="../../.gitbook/assets/Media (34).jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Mode d’emploi : ajouter un nouveau contact
+## Ajouter un nouveau contact
 
 1. Appuyez sur l' **Icône d’appel** sur le **Écran d’action principal**.
 
@@ -32,10 +32,25 @@ La fonction de gestion des contacts vous permet d’accéder à votre liste de n
 
 <figure><img src="../../.gitbook/assets/shared image (9).jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Accès rapide**: Les numéros configurés permettent une communication rapide avec les contacts importants.
-* 💡 **Utilisation future**: Les contacts enregistrés restent dans votre liste pour toutes les tâches futures.
+Le contact est enregistré dans votre liste de contacts, et vous pouvez l’appeler depuis l’**Icône d’appel** à tout moment.
+
+## Conseils
+
+{% hint style="info" %}
+**Accès rapide**: Les numéros configurés permettent une communication rapide avec les contacts importants.
+{% endhint %}
+
+{% hint style="info" %}
+**Utilisation future**: Les contacts enregistrés restent dans votre liste pour toutes les tâches futures.
+{% endhint %}
 
 \
 <br>
+
+## Rubriques connexes
+
+* [Activités](README.md)
+* [Tableau de bord](tableau-de-bord.md)
+* [Aller à](aller-a.md)

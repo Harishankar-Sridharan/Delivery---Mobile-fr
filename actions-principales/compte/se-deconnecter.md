@@ -2,7 +2,7 @@
 
 Le **Déconnexion** Cette fonctionnalité vous permet de mettre fin en toute sécurité à votre session d'application actuelle. Les opérateurs d'entrepôt, agents de quai et livreurs l'utilisent pour quitter l'interface mobile et protéger les données du compte. L'exécution de ce processus garantit que votre connexion spécifique est correctement fermée.
 
-#### Prise en main
+## Avant de commencer
 
 * Session de connexion active sur le **Nomadia Delivery** application mobile.
 * Accès à la **Actions principales** menu.
@@ -11,11 +11,11 @@ Le **Déconnexion** Cette fonctionnalité vous permet de mettre fin en toute sé
 
 <figure><img src="../../.gitbook/assets/image (147).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Déconnexion**: Une fonctionnalité située en bas de la liste des actions qui met fin à la session en cours.
 
-#### Procédure : Se déconnecter
+## Se déconnecter
 
 1. Ouvrez l' **Actions principales** menu.
 2. Faites défiler jusqu'en bas de la liste.
@@ -23,6 +23,17 @@ Le **Déconnexion** Cette fonctionnalité vous permet de mettre fin en toute sé
 
 <figure><img src="../../.gitbook/assets/image (148).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Fermeture de session**: En appuyant sur **Déconnexion** vous déconnectera immédiatement de cette session de connexion spécifique.
+Votre session se termine. Reconnectez-vous pour continuer à travailler dans l’application.
+
+## Conseils
+
+{% hint style="info" %}
+**Fermeture de session**: En appuyant sur **Déconnexion** vous déconnectera immédiatement de cette session de connexion spécifique.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Compte](README.md)
+* [Nouveautés](nouveautes.md)

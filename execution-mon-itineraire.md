@@ -2,7 +2,7 @@
 
 Le **Ma tournée** La page donne aux chauffeurs accès à toutes les tournées de livraison actuellement attribuées à leur compte. Les utilisateurs peuvent suivre l'avancement des livraisons, accéder à la navigation et effectuer des tâches de traitement directement depuis leur appareil mobile. Cette fonctionnalité garantit une synchronisation en temps réel entre les actions du chauffeur et le système back-office.
 
-#### Prise en main
+## Avant de commencer
 
 Pour accéder à votre travail attribué, assurez-vous de remplir ces conditions :
 
@@ -14,7 +14,7 @@ Pour accéder à votre travail attribué, assurez-vous de remplir ces conditions
 
 <figure><img src=".gitbook/assets/image.png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * Le **Mes tournées** La page affiche toutes les tournées actuellement attribuées à l'utilisateur connecté. Elle fournit un espace de travail centralisé pour gérer les opérations de livraison quotidiennes et suivre l'avancement des tournées. Chaque carte de tournée affiche les informations essentielles, notamment le nom de la tournée, les missions attribuées, l'avancement de la livraison et le statut actuel de la tournée. Les utilisateurs peuvent sélectionner une tournée pour afficher des informations détaillées, accéder à la navigation, suivre l'exécution des missions et effectuer des actions liées à la livraison. Cette page aide les chauffeurs à gérer efficacement les tournées qui leur sont attribuées et à rester informés des activités de livraison tout au long de la journée.
 
@@ -29,7 +29,7 @@ Pour accéder à votre travail attribué, assurez-vous de remplir ces conditions
 
 <figure><img src=".gitbook/assets/image (158).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Comment faire : interagir avec les clients
+## Interagir avec les clients
 
 1. Repérez la **mission** correspondante dans votre liste.
 2. Appuyez sur l' **icône téléphone** pour afficher le numéro de téléphone du client et l'appeler.
@@ -40,11 +40,15 @@ Pour accéder à votre travail attribué, assurez-vous de remplir ces conditions
 
 <figure><img src=".gitbook/assets/image (160).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Comment charger
+### Résultat
+
+Vous pouvez appeler le client ou obtenir l’itinéraire détaillé jusqu’à son adresse depuis la carte de la mission.
+
+## Charger le véhicule
 
 Reportez-vous au lien suivant pour accéder à la page de chargement. [https://app.gitbook.com/o/oWGpSeZsFYIlc5oQ3d3d/s/Nos1xNJbOzIyAIJFYYCX/main\_actions/deposit/mobile\_loading](/broken/pages/4b7a3c8319381f49b8369f2d57a7c89c28ee3507)
 
-#### Comment démarrer une tournée
+## Démarrer une tournée
 
 1. Terminez le processus de chargement.
 2. Une fois le chargement terminé, l' **Démarrer ma tournée** option s'affiche.
@@ -52,7 +56,11 @@ Reportez-vous au lien suivant pour accéder à la page de chargement. [https://a
 
 <figure><img src=".gitbook/assets/image (161).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Comment faire : effectuer une livraison
+### Résultat
+
+La tournée démarre, et vous pouvez effectuer les livraisons depuis la liste des missions.
+
+## Effectuer une livraison
 
 1. Ouvrez l' **mission** carte une fois que vous avez atteint la destination.
 2. Appuyez sur l' **Bouton de lecture** pour commencer le processus.
@@ -81,7 +89,11 @@ Reportez-vous au lien suivant pour accéder à la page de chargement. [https://a
 
 <figure><img src=".gitbook/assets/image (167).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Synchronisation du back-office
+### Résultat
+
+La livraison est validée. La signature, les photos et les informations de livraison sont envoyées au back-office.
+
+## Synchronisation du back-office
 
 Une fois la livraison confirmée :
 
@@ -93,3 +105,25 @@ Une fois la livraison confirmée :
 
 <figure><img src=".gitbook/assets/image (168).png" alt=""><figcaption></figcaption></figure>
 
+## Conseils
+
+{% hint style="info" %}
+**Redirection automatique** : l’application vous amène directement à la page d’exécution si le chargement est déjà terminé.
+{% endhint %}
+
+{% hint style="info" %}
+**Suivi visuel** : les missions terminées apparaissent en vert sur la carte et dans la liste des missions.
+{% endhint %}
+
+{% hint style="info" %}
+**Synchronisation en direct** : les signatures et les photos sont disponibles dans le back-office dès leur confirmation.
+{% endhint %}
+
+{% hint style="warning" %}
+**Appels obligatoires** : selon vos droits utilisateur, l’appel du client peut être obligatoire avant de continuer.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Créer une mission](creer-une-mission.md)
+* [Actions principales](actions-principales/README.md)

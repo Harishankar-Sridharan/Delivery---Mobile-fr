@@ -2,7 +2,7 @@
 
 Réaffectez instantanément les missions entre les livreurs grâce à la livraison numérique. Cette fonctionnalité permet aux répartiteurs de gérer efficacement les changements d’itinéraire et les problèmes opérationnels. Vous obtiendrez un transfert fluide des tâches de livraison, confirmé dans votre système.
 
-#### Prise en main
+## Avant de commencer
 
 * Compte mobile Nomadia Delivery actif.
 * Appareil mobile doté d’une caméra fonctionnelle pour le scan.
@@ -12,13 +12,13 @@ Réaffectez instantanément les missions entre les livreurs grâce à la livrais
 
 <figure><img src="../../.gitbook/assets/image (116).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Transférer des missions**: Lance le processus de transfert d’une tâche de livraison d’un utilisateur à un autre.
 * **Détail de la mission**: Affiche des informations spécifiques sur la tâche afin de s’assurer que la bonne mission est sélectionnée pour le transfert.
 * **Je comprends**: Un bouton de confirmation qui atteste de la prise en compte des instructions de scan.
 
-#### Mode d’emploi : transférer des machines
+## Transférer des machines
 
 1. Ouvrez l' **Menu des actions principales**.
 2. Appuyez sur **transférer des machines**.
@@ -49,3 +49,23 @@ Réaffectez instantanément les missions entre les livreurs grâce à la livrais
 <figure><img src="../../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
 
 <br>
+
+### Résultat
+
+La mission est transférée, un message **Synchronisation réussie** s’affiche, et la mission apparaît dans le back-office.
+
+## Conseils
+
+{% hint style="info" %}
+**Réactivité opérationnelle** : utilisez cette fonctionnalité pour gérer les changements de tournée imprévus sans papier.
+{% endhint %}
+
+{% hint style="warning" %}
+**Vérification** : consultez toujours les détails de la mission avant de scanner, pour ne pas transférer la mauvaise livraison.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Dépôt](README.md)
+* [Chargement](chargement.md)
+* [Supervision](supervision.md)

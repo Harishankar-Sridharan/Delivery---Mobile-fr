@@ -2,7 +2,7 @@
 
 Créez des missions de collecte ou de livraison directement sur les appareils mobiles sans utiliser le back office. Cette fonctionnalité permet aux chauffeurs et aux opérateurs de gérer de nouvelles affectations en déplacement. Les missions mobiles se synchronisent instantanément avec le back office pour un traitement immédiat.
 
-#### Pour commencer
+## Avant de commencer
 
 * Application mobile Nomadia Delivery active.
 * Appareil mobile avec une caméra fonctionnelle pour le scan de codes-barres.
@@ -10,13 +10,13 @@ Créez des missions de collecte ou de livraison directement sur les appareils mo
 * Ouvrez le **Nomadia Delivery** application mobile sur votre appareil.
 * Accédez à l’écran du tableau de bord mobile.
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Accès rapide :** Une section dédiée qui fournit des raccourcis vers les tâches et fonctionnalités fréquemment utilisées.
 
 <figure><img src=".gitbook/assets/image (149).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Mode d’emploi : créer une mission
+## Créer une mission
 
 1. Accédez à la **Accès rapide** section du tableau de bord mobile.
 2. Appuyez sur le **Créer** bouton.
@@ -53,7 +53,11 @@ Créez des missions de collecte ou de livraison directement sur les appareils mo
 
 <figure><img src=".gitbook/assets/image (156).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Vérifier la création de la mission
+### Résultat
+
+La mission est créée et apparaît dans votre liste de missions. Elle est synchronisée immédiatement avec le back-office.
+
+## Vérifier la création de la mission
 
 Une fois la mission créée avec succès :
 
@@ -65,8 +69,21 @@ Une fois la mission créée avec succès :
 
 Cela conclut le processus de création de mission.
 
-#### Conseils de productivité
+## Conseils
 
-* 💡 **Saisie manuelle** : Vous pouvez saisir manuellement un code-barres si la caméra ne peut pas lire une étiquette.
-* 💡 **Raccourcis d’adresse** : Sélectionnez **Adresse précédente** pour réutiliser la dernière adresse sélectionnée, ce qui permet de créer plus rapidement plusieurs missions pour le même lieu.
-* 💡 **Synchronisation instantanée** : Les missions créées sont immédiatement disponibles dans le back office pour gestion.
+{% hint style="info" %}
+**Saisie manuelle** : Vous pouvez saisir manuellement un code-barres si la caméra ne peut pas lire une étiquette.
+{% endhint %}
+
+{% hint style="info" %}
+**Raccourcis d’adresse** : Sélectionnez **Adresse précédente** pour réutiliser la dernière adresse sélectionnée, ce qui permet de créer plus rapidement plusieurs missions pour le même lieu.
+{% endhint %}
+
+{% hint style="info" %}
+**Synchronisation instantanée** : Les missions créées sont immédiatement disponibles dans le back office pour gestion.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Actions principales](actions-principales/README.md)
+* [Exécution - Mon itinéraire](execution-mon-itineraire.md)

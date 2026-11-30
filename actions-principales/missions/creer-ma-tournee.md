@@ -2,7 +2,7 @@
 
 La fonctionnalité Créer ma tournée permet aux utilisateurs mobiles de construire et de hiérarchiser manuellement des itinéraires de livraison spécifiques directement dans l'application mobile. Les utilisateurs peuvent définir les heures de départ, scanner les codes-barres des colis et confirmer la création de l'itinéraire en temps réel ; cela garantit que les activités de la flotte sont enregistrées avec précision et organisées pour les opérations quotidiennes.
 
-#### Prise en main
+## Avant de commencer
 
 * Accès à l'application mobile.
 * Matériel de numérisation ou caméra intégrée pour les codes-barres.
@@ -11,7 +11,7 @@ La fonctionnalité Créer ma tournée permet aux utilisateurs mobiles de constru
 
 <figure><img src="../../.gitbook/assets/image (3).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Libellé de l'itinéraire**: Affiche l'identifiant unique de l'itinéraire actuel.&#x20;
 * **Heure de départ**: Affiche l'heure de début prévue de la tournée de livraison.
@@ -20,7 +20,7 @@ La fonctionnalité Créer ma tournée permet aux utilisateurs mobiles de constru
 * **Classer l'itinéraire**: Interrupteur utilisé pour prioriser le trajet spécifique.&#x20;
 * **Scanner**: Active le scanner pour enregistrer les codes-barres des colis.&#x20;
 
-#### Comment faire : créer un itinéraire
+## Créer un itinéraire
 
 1. Appuyez sur **créer ma tournée** dans le **missions** menu.
 2. Entrez un **Libellé de l'itinéraire**.
@@ -50,8 +50,20 @@ La fonctionnalité Créer ma tournée permet aux utilisateurs mobiles de constru
 
 <figure><img src="../../.gitbook/assets/image (54).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Priorisation de l'itinéraire**: Activez l’ **classez l'itinéraire** option permettant de prioriser le trajet spécifique que vous empruntez.&#x20;
+L’itinéraire est créé et contient les colis que vous avez scannés.
+
+## Conseils
+
+{% hint style="info" %}
+**Priorisation de l'itinéraire**: Activez l’ **classez l'itinéraire** option permettant de prioriser le trajet spécifique que vous empruntez.&#x20;
+{% endhint %}
 
 <br>
+
+## Rubriques connexes
+
+* [Missions](README.md)
+* [Collectes non planifiées](collectes-non-planifiees.md)
+* [Ajouter des colis sur l'itinéraire](ajouter-des-colis-sur-litineraire.md)

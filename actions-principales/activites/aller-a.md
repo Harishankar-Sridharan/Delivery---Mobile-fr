@@ -2,7 +2,7 @@
 
 Le **aller à** Cette fonctionnalité vous permet d’accéder à vos emplacements de navigation enregistrés et de les gérer. Utilisez-la pour sélectionner rapidement des destinations et simplifier votre processus de planification d’itinéraire.
 
-#### Premiers pas
+## Avant de commencer
 
 * Assurez-vous d’avoir installé l’application Nomadia Delivery.
 * Connectez-vous à votre compte.
@@ -11,14 +11,14 @@ Le **aller à** Cette fonctionnalité vous permet d’accéder à vos emplacemen
 
 <figure><img src="../../.gitbook/assets/image (26).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **icône Aller à**: Ouvre le menu pour afficher ou ajouter des points de navigation.
 * **page Où voulez-vous aller**: Affiche tous les emplacements actuellement enregistrés dans l’application.
 
 <figure><img src="../../.gitbook/assets/Media (36).jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### **Mode d’emploi : ajouter une nouvelle destination**
+## Ajouter une nouvelle destination
 
 1. Appuyez sur le **aller à** icône sur le **écran d’action principal**.
 
@@ -36,7 +36,21 @@ Le **aller à** Cette fonctionnalité vous permet d’accéder à vos emplacemen
 
 <figure><img src="../../.gitbook/assets/Media (38).jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Navigation rapide**: Enregistrez les destinations fréquentes dans la liste pour un accès instantané pendant l’exécution de l’itinéraire.
-* 💡 La navigation vers l’agence est activée par défaut dans l’application
+La nouvelle destination est enregistrée dans la liste, et vous pouvez l’ouvrir depuis l’**icône Aller à** à tout moment.
+
+## Conseils
+
+{% hint style="info" %}
+**Navigation rapide**: Enregistrez les destinations fréquentes dans la liste pour un accès instantané pendant l’exécution de l’itinéraire.
+{% endhint %}
+
+{% hint style="info" %}
+La navigation vers l’agence est activée par défaut dans l’application
+{% endhint %}
+
+## Rubriques connexes
+
+* [Activités](README.md)
+* [Appeler](appeler.md)

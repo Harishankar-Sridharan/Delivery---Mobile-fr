@@ -2,7 +2,7 @@
 
 Gérez les colis qui n'ont pas encore été attribués à une tournée de livraison grâce à la fonctionnalité de livraison non planifiée. Cet outil vous permet d'identifier, charger et planifier les colis non attribués dans votre plan de livraison quotidien. En suivant ces étapes, vous vous assurerez que chaque colis est pris en compte et prêt à être expédié,.
 
-#### Prise en main
+## Avant de commencer
 
 Pour gérer les livraisons non planifiées, assurez-vous de disposer d'un compte de répartiteur actif et que l'appareil photo de votre appareil mobile fonctionne pour la numérisation.
 
@@ -31,7 +31,7 @@ Pour gérer les livraisons non planifiées, assurez-vous de disposer d'un compte
 
       <figure><img src="../../.gitbook/assets/image (32).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Mode d'emploi : charger et attribuer les livraisons non planifiées
+## Charger et attribuer les livraisons non planifiées
 
 **Identification et chargement des colis**
 
@@ -70,10 +70,28 @@ Pour gérer les livraisons non planifiées, assurez-vous de disposer d'un compte
 
 <figure><img src="../../.gitbook/assets/image (39).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Efficacité du code-barres**: Utilisez l'icône de scan pour trouver instantanément un colis spécifique au lieu de faire défiler la liste.
-* 💡 **Traitement en masse**: Sélectionnez plusieurs colis à la fois pour attribuer plusieurs livraisons à une tournée en une seule action.&#x20;
-* 💡 **Vérification visuelle**: Vérifiez la présence du petit cercle vert à côté d'un colis pour confirmer qu'il a bien été chargé.&#x20;
+Les colis sélectionnés sont attribués à la tournée choisie pour la date sélectionnée.
+
+## Conseils
+
+{% hint style="info" %}
+**Efficacité du code-barres**: Utilisez l'icône de scan pour trouver instantanément un colis spécifique au lieu de faire défiler la liste.
+{% endhint %}
+
+{% hint style="info" %}
+**Traitement en masse**: Sélectionnez plusieurs colis à la fois pour attribuer plusieurs livraisons à une tournée en une seule action.&#x20;
+{% endhint %}
+
+{% hint style="info" %}
+**Vérification visuelle**: Vérifiez la présence du petit cercle vert à côté d'un colis pour confirmer qu'il a bien été chargé.&#x20;
+{% endhint %}
 
 <br>
+
+## Rubriques connexes
+
+* [Missions](README.md)
+* [Mes itinéraires](mes-itineraires.md)
+* [Collectes non planifiées](collectes-non-planifiees.md)

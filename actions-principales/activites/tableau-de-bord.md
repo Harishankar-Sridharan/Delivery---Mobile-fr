@@ -2,7 +2,7 @@
 
 Le tableau de bord mobile offre une visibilité en temps réel sur les informations de tournée, notamment la date de la tournée, le nombre de missions, la distance totale prévue (km), le temps de conduite total et le statut actuel de la tournée (par exemple, En avance, À l'heure ou En retard). Cela permet aux utilisateurs de suivre en un coup d'œil l'avancement de la tournée et les performances opérationnelles.
 
-#### Prise en main
+## Avant de commencer
 
 * Application mobile Nomadia Delivery installée.
 * Compte utilisateur actif et identifiants de connexion.
@@ -12,7 +12,7 @@ Le tableau de bord mobile offre une visibilité en temps réel sur les informati
 
 <figure><img src="../../.gitbook/assets/image (4).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Créer**: Générez des actions opérationnelles directement dans l'application mobile.
 * **Réception**: Gérez et suivez les opérations de réception des colis.
@@ -44,7 +44,7 @@ Le tableau de bord mobile offre une visibilité en temps réel sur les informati
 
 <figure><img src="../../.gitbook/assets/image (19).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Mode d'emploi : suivre et gérer les tournées
+## Suivre et gérer les tournées
 
 1. Ouvrez l' **Ma tournée** section depuis le tableau de bord.
 
@@ -57,7 +57,11 @@ Le tableau de bord mobile offre une visibilité en temps réel sur les informati
 
 <figure><img src="../../.gitbook/assets/image (21).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Mode d'emploi : scanner les colis pour vérification
+### Résultat
+
+Vous voyez l’avancement, le nombre total de kilomètres et la durée totale de travail de votre tournée.
+
+## Scanner les colis pour vérification
 
 1. Appuyez sur l' **icône de scan d'information** dans le coin supérieur droit.
 
@@ -68,7 +72,11 @@ Le tableau de bord mobile offre une visibilité en temps réel sur les informati
 
 <figure><img src="../../.gitbook/assets/Media (33).jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Mode d'emploi : consulter l'activité récente
+### Résultat
+
+Les détails du colis s’affichent à l’écran.
+
+## Consulter l'activité récente
 
 1. Faites défiler jusqu'à la **Ma dernière action** section du tableau de bord.
 2. Repérez les **missions scannées** et les informations de mission.
@@ -76,7 +84,11 @@ Le tableau de bord mobile offre une visibilité en temps réel sur les informati
 
 <figure><img src="../../.gitbook/assets/image (23).png" alt="" width="540"><figcaption></figcaption></figure>
 
-### **Mode d'emploi : sélectionner une agence**
+### Résultat
+
+Vous voyez les missions que vous avez scannées récemment, avec la date et l’heure de chaque action.
+
+## Sélectionner une agence
 
 1. Consultez l' **Sélection de l'agence** fenêtre contextuelle qui apparaît si vous avez plusieurs agences.
 2. Sélectionnez l'agence requise dans la liste.
@@ -84,7 +96,11 @@ Le tableau de bord mobile offre une visibilité en temps réel sur les informati
 
 <figure><img src="../../.gitbook/assets/image (24).png" alt="" width="540"><figcaption></figcaption></figure>
 
-### Mode d'emploi : synchroniser les données
+### Résultat
+
+Le **tableau de bord** est actualisé et affiche l’agence active.
+
+## Synchroniser les données
 
 1. Repérez le **Synchronisation en ligne** section pour consulter votre état actuel.
 2. Appuyez sur l' **Actualiser** bouton.
@@ -92,9 +108,29 @@ Le tableau de bord mobile offre une visibilité en temps réel sur les informati
 
 <figure><img src="../../.gitbook/assets/image (25).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Conseils de productivité
+### Résultat
 
-* 💡 **Vérification instantanée**: Utilisez la **icône de scan d'information** pour vérifier rapidement les détails du colis sans parcourir les menus.
-* 💡 **Suivi de l'avancement**: Surveillez la **progression de la tournée** barre pour respecter le planning pendant les livraisons.
-* ⚠️ **Précision du chargement** : Vérifiez toujours le **statut de chargement** pour vous assurer que les colis ne sont pas « chargés partiellement » avant le départ.
-* 💡 **Dernières mises à jour**: Utilisez la **Actualiser** bouton régulièrement pour télécharger les données les plus récentes depuis le back office.
+Les dernières données sont téléchargées depuis le back-office, et l’**horodatage de la dernière synchronisation** affiche l’heure actuelle.
+
+## Conseils
+
+{% hint style="info" %}
+**Vérification instantanée**: Utilisez la **icône de scan d'information** pour vérifier rapidement les détails du colis sans parcourir les menus.
+{% endhint %}
+
+{% hint style="info" %}
+**Suivi de l'avancement**: Surveillez la **progression de la tournée** barre pour respecter le planning pendant les livraisons.
+{% endhint %}
+
+{% hint style="warning" %}
+**Précision du chargement** : Vérifiez toujours le **statut de chargement** pour vous assurer que les colis ne sont pas « chargés partiellement » avant le départ.
+{% endhint %}
+
+{% hint style="info" %}
+**Dernières mises à jour**: Utilisez la **Actualiser** bouton régulièrement pour télécharger les données les plus récentes depuis le back office.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Activités](README.md)
+* [Appeler](appeler.md)

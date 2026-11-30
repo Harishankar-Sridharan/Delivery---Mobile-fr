@@ -2,7 +2,7 @@
 
 La fonctionnalité de déchargement permet aux chauffeurs de retourner efficacement les colis non livrés au dépôt ou au port. Elle garantit un suivi précis des stocks en mettant à jour le statut du colis en temps réel pour le chauffeur et le dispatcheur,. L’utilisation de cet outil garantit que chaque article est pris en compte à la fin d’une tournée.
 
-#### Prise en main
+## Avant de commencer
 
 Prérequis pour utiliser la fonctionnalité de déchargement :
 
@@ -14,12 +14,12 @@ Prérequis pour utiliser la fonctionnalité de déchargement :
 
 <figure><img src="../../.gitbook/assets/image (100).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Aperçu de la fonctionnalité
+## Présentation de la fonctionnalité
 
 * **Décharger**: Lance le flux de retour des colis qui n’ont pas pu être livrés
 * **Cercle vert**: Indique qu’un colis a été scanné et reconnu avec succès par le système.
 
-#### Mode d’emploi : décharger des colis
+## Décharger des colis
 
 1. Appuyez sur l' **Décharger** bouton du menu principal des actions.
 2. Scannez le code-barres du colis que vous souhaitez décharger.
@@ -36,3 +36,22 @@ Prérequis pour utiliser la fonctionnalité de déchargement :
 
 <figure><img src="../../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
 
+### Résultat
+
+Les colis sont retournés au dépôt, et le statut de déchargement est visible dans le journal de la mission et dans le back-office.
+
+## Conseils
+
+{% hint style="info" %}
+**Synchronisation avec le back-office** : les répartiteurs voient le statut de déchargement dans le back-office dès que le chauffeur confirme.
+{% endhint %}
+
+{% hint style="warning" %}
+**Vérification obligatoire** : vérifiez toujours la présence du cercle vert après le scan pour vous assurer que le colis est bien enregistré pour le retour.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Dépôt](README.md)
+* [Préparer les colis](preparer-les-colis.md)
+* [Chargement](chargement.md)
