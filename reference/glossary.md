@@ -26,12 +26,14 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Mise à quai** | La préparation des colis avant leur chargement sur les tournées de livraison. Voir [Mise à quai](../actions-principales/depot/mise-a-quai.md). |
 | **Mission** | Une tâche de livraison ou de collecte effectuée par le livreur. Voir [Missions](../actions-principales/missions/README.md). |
 | **Mission de transfert** | La réaffectation de missions d’un livreur à un autre. Voir [Missions de transfert](../actions-principales/depot/missions-de-transfert.md). |
+| **Mode hors ligne** | Le travail dans l’application sans connexion internet. Les actions sont enregistrées sur l’appareil et synchronisées automatiquement avec le back-office au retour de la connexion. Voir [Mode hors ligne](../actions-principales/mode-hors-ligne.md). |
 | **Mode sans itinéraire** | Un mode de travail centré sur le suivi des colis et les changements de statut, sans tournées planifiées. Voir [Mode sans itinéraire](../mode-sans-itineraire/README.md). |
 | **Navette** | Un transport de colis entre bâtiments, avec les colis scannés dans l’application. Voir [Gestion des navettes - scénario négatif](../mode-sans-itineraire/gestion-des-navettes-scenario-negatif.md). |
 | **Réception** | L’accusé de réception des colis qui arrivent dans un hub, un entrepôt, un aéroport ou une agence. Voir [Réception](../actions-principales/depot/reception.md). |
 | **Statut** | L’étape d’un colis ou d’une mission. Il est mis à jour dans l’application et synchronisé en temps réel avec le back-office. Voir [Changement de statut](../mode-sans-itineraire/changement-de-statut.md). |
 | **Stocker** | La validation de la zone de quai où les colis sont conservés avant la livraison. Voir [Stocker](../actions-principales/depot/stocker.md). |
 | **Supervision** | La vue en temps réel des opérations de livraison depuis l’appareil mobile. Voir [Supervision](../actions-principales/depot/supervision.md). |
+| **Synchronisation** | L’échange de données entre l’application et le back-office. Elle a lieu à la connexion et automatiquement au retour de la connexion après un travail hors ligne. Voir [Mode hors ligne](../actions-principales/mode-hors-ligne.md). |
 | **Tableau de bord** | L’écran qui affiche la date de la tournée, le nombre de missions, la distance prévue, le temps de conduite et le statut de la tournée. Voir [Tableau de bord](../actions-principales/activites/tableau-de-bord.md). |
 | **Tournée (itinéraire)** | La liste ordonnée des missions qu’un livreur effectue dans la journée. Voir [Mes itinéraires](../actions-principales/missions/mes-itineraires.md) et [Exécution - Mon itinéraire](../execution-mon-itineraire.md). |
 

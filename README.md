@@ -49,7 +49,7 @@ L’application s’adapte au rôle et aux droits de chaque utilisateur : le men
 
 | Section | Ce que vous trouverez |
 | ------- | --------------------- |
-| [Actions principales](actions-principales/README.md) | Le menu principal : [Activités](actions-principales/activites/README.md), [Missions](actions-principales/missions/README.md), [Dépôt](actions-principales/depot/README.md) et [Compte](actions-principales/compte/README.md). |
+| [Actions principales](actions-principales/README.md) | Le menu principal : [Activités](actions-principales/activites/README.md), [Missions](actions-principales/missions/README.md), [Dépôt](actions-principales/depot/README.md) et [Compte](actions-principales/compte/README.md), ainsi que le [Mode hors ligne](actions-principales/mode-hors-ligne.md). |
 | [Créer une mission](creer-une-mission.md) | Comment créer des missions de collecte ou de livraison sur l’appareil mobile. |
 | [Exécution - Mon itinéraire](execution-mon-itineraire.md) | Comment consulter et effectuer les tournées qui vous sont attribuées. |
 
@@ -80,6 +80,7 @@ L’application s’adapte au rôle et aux droits de chaque utilisateur : le men
 | Charger mon véhicule | [Chargement](actions-principales/depot/chargement.md) |
 | Rapporter les colis non livrés | [Déchargement](actions-principales/depot/dechargement.md) |
 | Confier mes missions à un autre livreur | [Missions de transfert](actions-principales/depot/missions-de-transfert.md) |
+| Continuer à travailler sans réseau | [Mode hors ligne](actions-principales/mode-hors-ligne.md) |
 | Changer d’agence | [Agences](actions-principales/compte/agences.md) |
 | Trouver une rubrique par son nom | [Trouver une rubrique (A–Z)](reference/find-a-topic.md) |
 | Comprendre un terme | [Glossaire](reference/glossary.md) |

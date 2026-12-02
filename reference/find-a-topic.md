@@ -69,6 +69,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Mise à quai](../actions-principales/depot/mise-a-quai.md) | Actions principales | Préparez les colis avant leur chargement sur les tournées de livraison. |
 | [Missions](../actions-principales/missions/README.md) | Actions principales | Gérez vos tâches de livraison et de collecte depuis un même espace. |
 | [Missions de transfert](../actions-principales/depot/missions-de-transfert.md) | Actions principales | Réaffectez des missions d’un livreur à un autre. |
+| [Mode hors ligne](../actions-principales/mode-hors-ligne.md) | Actions principales | Continuez à travailler sur votre tournée sans réseau, et synchronisez automatiquement au retour de la connexion. |
 | [Mode sans itinéraire](../mode-sans-itineraire/README.md) | Mode sans itinéraire | Suivez les colis et changez leur statut sans tournées planifiées. |
 
 ## N

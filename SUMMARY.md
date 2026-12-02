@@ -37,6 +37,7 @@
     * [Évaluer l'application](actions-principales/compte/evaluer-lapplication.md)
     * [Nouveautés](actions-principales/compte/nouveautes.md)
     * [Se déconnecter](actions-principales/compte/se-deconnecter.md)
+  * [Mode hors ligne](actions-principales/mode-hors-ligne.md)
 * [Créer une mission](creer-une-mission.md)
 * [Exécution - Mon itinéraire](execution-mon-itineraire.md)
 
