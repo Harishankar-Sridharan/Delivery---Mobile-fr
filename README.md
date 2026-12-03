@@ -52,6 +52,7 @@ L’application s’adapte au rôle et aux droits de chaque utilisateur : le men
 | [Actions principales](actions-principales/README.md) | Le menu principal : [Activités](actions-principales/activites/README.md), [Missions](actions-principales/missions/README.md), [Dépôt](actions-principales/depot/README.md) et [Compte](actions-principales/compte/README.md), ainsi que le [Mode hors ligne](actions-principales/mode-hors-ligne.md). |
 | [Créer une mission](creer-une-mission.md) | Comment créer des missions de collecte ou de livraison sur l’appareil mobile. |
 | [Exécution - Mon itinéraire](execution-mon-itineraire.md) | Comment consulter et effectuer les tournées qui vous sont attribuées. |
+| [Questionnaire de fin de tournée](questionnaire-de-fin-de-tournee.md) | Comment remplir le questionnaire du véhicule à la fin de votre tournée. |
 
 ### Scénarios
 
@@ -77,6 +78,7 @@ L’application s’adapte au rôle et aux droits de chaque utilisateur : le men
 | Créer une mission | [Créer une mission](creer-une-mission.md) |
 | Mettre à jour des missions en scannant | [Mettre à jour les missions](actions-principales/missions/mettre-a-jour-les-missions.md) |
 | Réceptionner des colis au dépôt | [Réception](actions-principales/depot/reception.md) |
+| Remplir le questionnaire à la fin de ma tournée | [Questionnaire de fin de tournée](questionnaire-de-fin-de-tournee.md) |
 | Charger mon véhicule | [Chargement](actions-principales/depot/chargement.md) |
 | Rapporter les colis non livrés | [Déchargement](actions-principales/depot/dechargement.md) |
 | Confier mes missions à un autre livreur | [Missions de transfert](actions-principales/depot/missions-de-transfert.md) |

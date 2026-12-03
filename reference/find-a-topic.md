@@ -85,6 +85,12 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Paramètres](../actions-principales/compte/parametres.md) | Actions principales | Personnalisez les paramètres de l’application et consultez les informations de l’appareil. |
 | [Préparer les colis](../actions-principales/depot/preparer-les-colis.md) | Actions principales | Organisez et préparez les colis avant leur chargement sur les tournées de livraison. |
 
+## Q
+
+| Rubrique | Section | Ce qu’elle vous permet de faire |
+| -------- | ------- | ------------------------------- |
+| [Questionnaire de fin de tournée](../questionnaire-de-fin-de-tournee.md) | Guide des opérations | Remplissez le questionnaire du véhicule à la fin de votre tournée, et consultez les réponses dans le back-office. |
+
 ## R
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
