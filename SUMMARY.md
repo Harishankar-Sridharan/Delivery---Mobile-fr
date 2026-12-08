@@ -42,6 +42,7 @@
 * [Exécution - Mon itinéraire](execution-mon-itineraire.md)
 * [Questionnaire de fin de tournée](questionnaire-de-fin-de-tournee.md)
 * [Ouvrir les applications de navigation](ouvrir-les-applications-de-navigation.md)
+* [Commentaire du client à la signature](commentaire-du-client-a-la-signature.md)
 
 ## Scénarios
 

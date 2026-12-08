@@ -54,6 +54,7 @@ L’application s’adapte au rôle et aux droits de chaque utilisateur : le men
 | [Exécution - Mon itinéraire](execution-mon-itineraire.md) | Comment consulter et effectuer les tournées qui vous sont attribuées. |
 | [Questionnaire de fin de tournée](questionnaire-de-fin-de-tournee.md) | Comment remplir le questionnaire du véhicule à la fin de votre tournée. |
 | [Ouvrir les applications de navigation](ouvrir-les-applications-de-navigation.md) | Comment ouvrir Google Maps ou une autre application de navigation pour vous rendre à un arrêt. |
+| [Commentaire du client à la signature](commentaire-du-client-a-la-signature.md) | Comment le client laisse une remarque sur la livraison avant de signer. |
 
 ### Scénarios
 
@@ -81,6 +82,7 @@ L’application s’adapte au rôle et aux droits de chaque utilisateur : le men
 | Réceptionner des colis au dépôt | [Réception](actions-principales/depot/reception.md) |
 | Remplir le questionnaire à la fin de ma tournée | [Questionnaire de fin de tournée](questionnaire-de-fin-de-tournee.md) |
 | Obtenir l’itinéraire vers un client | [Ouvrir les applications de navigation](ouvrir-les-applications-de-navigation.md) |
+| Permettre au client de laisser un commentaire à la signature | [Commentaire du client à la signature](commentaire-du-client-a-la-signature.md) |
 | Charger mon véhicule | [Chargement](actions-principales/depot/chargement.md) |
 | Rapporter les colis non livrés | [Déchargement](actions-principales/depot/dechargement.md) |
 | Confier mes missions à un autre livreur | [Missions de transfert](actions-principales/depot/missions-de-transfert.md) |

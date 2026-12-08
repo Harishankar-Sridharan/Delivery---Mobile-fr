@@ -27,6 +27,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Changement de statut](../mode-sans-itineraire/changement-de-statut.md) | Mode sans itinéraire | Mettez à jour le statut des colis et des machines pour un suivi en temps réel dans le back-office. |
 | [Chargement](../actions-principales/depot/chargement.md) | Actions principales | Chargez les colis de votre tournée et suivez le chargement. |
 | [Collectes non planifiées](../actions-principales/missions/collectes-non-planifiees.md) | Actions principales | Gérez les colis qui ne sont pas encore attribués à une tournée de collecte. |
+| [Commentaire du client à la signature](../commentaire-du-client-a-la-signature.md) | Guide des opérations | Permettez au client de laisser une remarque sur la livraison avant de signer. |
 | [Compte](../actions-principales/compte/README.md) | Actions principales | Accédez à vos paramètres utilisateur et aux informations de l’application. |
 | [Connexion](../lancement-de-lapplication/connexion.md) | Lancement de l'application | Connectez-vous de manière sécurisée à l’application mobile Delivery. |
 | [Créer ma tournée](../actions-principales/missions/creer-ma-tournee.md) | Actions principales | Construisez et hiérarchisez votre propre tournée de livraison directement dans l’application. |
