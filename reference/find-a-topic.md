@@ -78,6 +78,12 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | -------- | ------- | ------------------------------- |
 | [Nouveautés](../actions-principales/compte/nouveautes.md) | Actions principales | Consultez les notes de version de l’application. |
 
+## O
+
+| Rubrique | Section | Ce qu’elle vous permet de faire |
+| -------- | ------- | ------------------------------- |
+| [Ouvrir les applications de navigation](../ouvrir-les-applications-de-navigation.md) | Guide des opérations | Ouvrez Google Maps ou une autre application de navigation sur l’emplacement d’un arrêt. |
+
 ## P
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |

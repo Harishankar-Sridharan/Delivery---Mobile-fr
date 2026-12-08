@@ -38,6 +38,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Synchronisation** | L’échange de données entre l’application et le back-office. Elle a lieu à la connexion et automatiquement au retour de la connexion après un travail hors ligne. Voir [Mode hors ligne](../actions-principales/mode-hors-ligne.md). |
 | **Tableau de bord** | L’écran qui affiche la date de la tournée, le nombre de missions, la distance prévue, le temps de conduite et le statut de la tournée. Voir [Tableau de bord](../actions-principales/activites/tableau-de-bord.md). |
 | **Tournée (itinéraire)** | La liste ordonnée des missions qu’un livreur effectue dans la journée. Voir [Mes itinéraires](../actions-principales/missions/mes-itineraires.md) et [Exécution - Mon itinéraire](../execution-mon-itineraire.md). |
+| **Y aller** | Le bouton avec une icône en forme de flèche qui ouvre l’application de navigation du téléphone, par exemple Google Maps, sur l’emplacement de l’arrêt. Voir [Ouvrir les applications de navigation](../ouvrir-les-applications-de-navigation.md). |
 
 ## Rubriques connexes
 
